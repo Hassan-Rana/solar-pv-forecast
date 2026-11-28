@@ -1,0 +1,38 @@
+{
+  "test_start": "2025-11-22",
+  "test_end": "2026-11-22",
+  "scores": {
+    "ML correction": {
+      "mae_kw": 0.35639979872451005,
+      "rmse_kw": 0.560056596251118,
+      "nmae_pct": 5.939996645408502,
+      "daily_energy_mae_kwh": 2.944736455191142,
+      "bias_kw": -0.023045225811628246,
+      "skill_vs_persistence": 0.35815280093480883
+    },
+    "Physics on forecast": {
+      "mae_kw": 0.43663170767054826,
+      "rmse_kw": 0.7233169767602974,
+      "nmae_pct": 7.277195127842472,
+      "daily_energy_mae_kwh": 3.7596152753395358,
+      "bias_kw": -0.18485385617387734,
+      "skill_vs_persistence": 0.1710498926759635
+    },
+    "Persistence": {
+      "mae_kw": 0.5234760481231212,
+      "rmse_kw": 0.8725699778184031,
+      "nmae_pct": 8.72460080205202,
+      "daily_energy_mae_kwh": 4.87531428441873,
+      "bias_kw": -0.0009563002364563426,
+      "skill_vs_persistence": 0.0
+    },
+    "Clear-sky": {
+      "mae_kw": 0.8127243304937265,
+      "rmse_kw": 1.2260569370178411,
+      "nmae_pct": 13.545405508228775,
+      "daily_energy_mae_kwh": 8.876411140539384,
+      "bias_kw": 0.7596675789443732,
+      "skill_vs_persistence": -0.40511015527170113
+    }
+  }
+}
