@@ -3,36 +3,36 @@
   "test_end": "2026-12-10",
   "scores": {
     "ML correction": {
-      "mae_kw": 0.3690369549320537,
-      "rmse_kw": 0.5787695328419858,
-      "nmae_pct": 6.150615915534228,
-      "daily_energy_mae_kwh": 3.1035501313357887,
-      "bias_kw": -0.012967623276884496,
-      "skill_vs_persistence": 0.34932863783322476
+      "mae_kw": 0.37238320986073076,
+      "rmse_kw": 0.5865100001250254,
+      "nmae_pct": 6.206386831012179,
+      "daily_energy_mae_kwh": 3.1427221900261664,
+      "bias_kw": -0.01107876285583378,
+      "skill_vs_persistence": 0.337516047705277
     },
     "Physics on forecast": {
-      "mae_kw": 0.4465767167414268,
-      "rmse_kw": 0.7346420670372934,
-      "nmae_pct": 7.442945279023779,
-      "daily_energy_mae_kwh": 3.8489555250646017,
-      "bias_kw": -0.16742489244381115,
-      "skill_vs_persistence": 0.17409171122579403
+      "mae_kw": 0.4436886758878216,
+      "rmse_kw": 0.7326266771809776,
+      "nmae_pct": 7.394811264797028,
+      "daily_energy_mae_kwh": 3.8197612123035283,
+      "bias_kw": -0.16481520682000125,
+      "skill_vs_persistence": 0.1724720523913621
     },
     "Persistence": {
-      "mae_kw": 0.5329567601396139,
-      "rmse_kw": 0.8894959368038698,
-      "nmae_pct": 8.882612668993564,
-      "daily_energy_mae_kwh": 5.001869193226368,
-      "bias_kw": -0.00039163666431311835,
+      "mae_kw": 0.527708501477962,
+      "rmse_kw": 0.8853195584488684,
+      "nmae_pct": 8.795141691299367,
+      "daily_energy_mae_kwh": 4.951636514572419,
+      "bias_kw": -0.00036427454071473627,
       "skill_vs_persistence": 0.0
     },
     "Clear-sky": {
-      "mae_kw": 0.8025450559509839,
-      "rmse_kw": 1.2151376762479145,
-      "nmae_pct": 13.375750932516398,
-      "daily_energy_mae_kwh": 8.732544732157779,
-      "bias_kw": 0.7474194227280119,
-      "skill_vs_persistence": -0.36609693869332127
+      "mae_kw": 0.80174442940594,
+      "rmse_kw": 1.2155450884750096,
+      "nmae_pct": 13.362407156765668,
+      "daily_energy_mae_kwh": 8.762597087330478,
+      "bias_kw": 0.7525586617191291,
+      "skill_vs_persistence": -0.3730015076191422
     }
   }
 }
