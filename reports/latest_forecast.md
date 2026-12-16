@@ -1,19 +1,19 @@
-# PV forecast for Wednesday 16 December 2026
+# PV forecast for Thursday 17 December 2026
 
-Issued 2026-12-15 12:31 UTC. Rooftop system: 6 kWp, 35° tilt, facing south, Debrecen.
+Issued 2026-12-16 07:45 UTC. Rooftop system: 6 kWp, 35° tilt, facing south, Debrecen.
 
-* **Expected energy: 2.7 kWh** (15 % of a cloudless day, 18.1 kWh)
-* Peak output about **0.53 kW** at 12:00 (hour ending), mean cloud cover 100 %
+* **Expected energy: 14.0 kWh** (80 % of a cloudless day, 17.5 kWh)
+* Peak output about **2.95 kW** at 11:00 (hour ending), mean cloud cover 62 %
 
 ![tomorrow](tomorrow.svg)
 
 | Hour ending | Forecast kW | Physics kW | Clear-sky kW | Cloud % | Temp °C |
 |---|---:|---:|---:|---:|---:|
-| 08:00 | 0.00 | 0.01 | 0.01 | 100 | 0.8 |
-| 09:00 | 0.31 | 0.02 | 1.43 | 100 | 0.8 |
-| 10:00 | 0.39 | 0.03 | 2.65 | 100 | 0.9 |
-| 11:00 | 0.43 | 0.03 | 3.29 | 100 | 0.9 |
-| 12:00 | 0.53 | 0.04 | 3.48 | 100 | 1.0 |
-| 13:00 | 0.38 | 0.04 | 3.26 | 100 | 1.0 |
-| 14:00 | 0.40 | 0.04 | 2.61 | 100 | 1.2 |
-| 15:00 | 0.30 | 0.03 | 1.37 | 100 | 1.5 |
+| 08:00 | 0.00 | 0.25 | 0.01 | 2 | 0.7 |
+| 09:00 | 1.60 | 1.56 | 1.40 | 16 | 1.6 |
+| 10:00 | 2.00 | 2.54 | 2.57 | 2 | 3.1 |
+| 11:00 | 2.95 | 3.11 | 3.17 | 99 | 4.3 |
+| 12:00 | 2.70 | 3.26 | 3.35 | 5 | 5.2 |
+| 13:00 | 2.02 | 3.12 | 3.14 | 1 | 6.1 |
+| 14:00 | 1.61 | 2.52 | 2.54 | 24 | 6.4 |
+| 15:00 | 1.09 | 1.48 | 1.35 | 88 | 5.9 |
