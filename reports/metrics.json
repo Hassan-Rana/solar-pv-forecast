@@ -1,38 +1,38 @@
 {
-  "test_start": "2025-12-15",
-  "test_end": "2026-12-15",
+  "test_start": "2025-12-16",
+  "test_end": "2026-12-16",
   "scores": {
     "ML correction": {
-      "mae_kw": 0.36833848052242935,
-      "rmse_kw": 0.5815699651473487,
-      "nmae_pct": 6.138974675373823,
-      "daily_energy_mae_kwh": 3.1154081460154677,
-      "bias_kw": -0.02127779101622463,
-      "skill_vs_persistence": 0.3456681938356502
+      "mae_kw": 0.37255488302986356,
+      "rmse_kw": 0.5929570203650645,
+      "nmae_pct": 6.2092480504977265,
+      "daily_energy_mae_kwh": 3.150229545157086,
+      "bias_kw": -0.013367325926384366,
+      "skill_vs_persistence": 0.336322798711192
     },
     "Physics on forecast": {
-      "mae_kw": 0.44635568221687055,
-      "rmse_kw": 0.7371720628116686,
-      "nmae_pct": 7.439261370281176,
-      "daily_energy_mae_kwh": 3.8448389115718715,
-      "bias_kw": -0.1669814654775924,
-      "skill_vs_persistence": 0.17059828357668472
+      "mae_kw": 0.4465565866686749,
+      "rmse_kw": 0.7372153618240653,
+      "nmae_pct": 7.442609777811249,
+      "daily_energy_mae_kwh": 3.8472731768759245,
+      "bias_kw": -0.16719174187629032,
+      "skill_vs_persistence": 0.1748592034861447
     },
     "Persistence": {
-      "mae_kw": 0.5295590071663315,
-      "rmse_kw": 0.8887997796660286,
-      "nmae_pct": 8.825983452772192,
-      "daily_energy_mae_kwh": 4.972641306809624,
-      "bias_kw": -0.0034055812045078768,
+      "mae_kw": 0.532718170853068,
+      "rmse_kw": 0.8934419009928161,
+      "nmae_pct": 8.878636180884468,
+      "daily_energy_mae_kwh": 5.010208012946173,
+      "bias_kw": -0.00016049872964919907,
       "skill_vs_persistence": 0.0
     },
     "Clear-sky": {
-      "mae_kw": 0.79940869298707,
-      "rmse_kw": 1.2136803897817783,
-      "nmae_pct": 13.323478216451166,
-      "daily_energy_mae_kwh": 8.731743215182478,
-      "bias_kw": 0.7498934464238332,
-      "skill_vs_persistence": -0.3655273297185395
+      "mae_kw": 0.799614934992749,
+      "rmse_kw": 1.2141062203939736,
+      "nmae_pct": 13.326915583212484,
+      "daily_energy_mae_kwh": 8.734130776324724,
+      "bias_kw": 0.7500996884295122,
+      "skill_vs_persistence": -0.35890897779119935
     }
   }
 }
